@@ -1,4 +1,4 @@
-# codeAlpha-languagetranslatorapp
+languagetranslatorapp
 A simple and responsive Languages Translator built using HTML,CSS,and Javascript.
 ##Technology Used:
 *HTML5
